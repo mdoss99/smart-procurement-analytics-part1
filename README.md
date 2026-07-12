@@ -239,3 +239,4 @@ Missing values, duplicate records, data types, outliers, skewness, correlations,
 
 The cleaned dataset is ready to be used in Part 2 for regression and classification machine learning models.
 "# Smart-procurement-analytics-capstone" 
+"# Smart-procurement-analytics-capstone" 
